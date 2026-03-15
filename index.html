@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WB Shop - Мой Wildberries</title>
+  <link rel="stylesheet" href="gaga.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+  <header>
+    <div class="header-top">
+      <div class="container">
+        <div class="logo">
+          <h1>WB <span>Shop</span></h1>
+        </div>
+        <div class="search-bar">
+          <input type="text" id="searchInput" placeholder="Искать товары...">
+          <button id="searchBtn"><i class="fas fa-search"></i></button>
+        </div>
+        <div class="user-actions">
+          <div class="cart-icon" id="cartIcon">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count" id="cartCount">0</span>
+          </div>
+          <div class="user-profile">
+            <i class="fas fa-user"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+    <nav class="categories-nav">
+      <div class="container">
+        <ul class="categories-list" id="categoriesList">
+          <li class="active" data-category="all">Все</li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="filters-section">
+      <h3>Фильтры</h3>
+      <div class="price-filter">
+        <h4>Цена</h4>
+        <div class="price-inputs">
+          <input type="number" id="minPrice" placeholder="От" min="0">
+          <input type="number" id="maxPrice" placeholder="До" min="0">
+        </div>
+        <button id="applyFilter">Применить</button>
+      </div>
+      <div class="sort-filter">
+        <h4>Сортировка</h4>
+        <select id="sortSelect">
+          <option value="default">По умолчанию</option>
+          <option value="priceAsc">Цена (по возрастанию)</option>
+          <option value="priceDesc">Цена (по убыванию)</option>
+          <option value="nameAsc">Название (А-Я)</option>
+          <option value="nameDesc">Название (Я-А)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="products-grid" id="productsGrid">
+      <!-- Товары будут загружаться сюда -->
+    </div>
+  </main>
+
+  <div class="cart-modal" id="cartModal">
+    <div class="cart-content">
+      <div class="cart-header">
+        <h2>Корзина</h2>
+        <span class="close-cart" id="closeCart">&times;</span>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <!-- Товары в корзине -->
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Итого:</span>
+          <span id="cartTotal">0 ₽</span>
+        </div>
+        <button class="checkout-btn">Оформить заказ</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 S-WB Shop - Ваш лучший онлайн магазин</p>
+    </div>
+  </footer>
+
+  <script src="gu.js"></script>
+</body>
+
+</html>
